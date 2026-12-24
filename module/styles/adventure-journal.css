@@ -1,0 +1,86 @@
+/* RPG-Up Adventure Builder — Estilos semânticos para Foundry VTT V14 + dnd5e 6.1.x */
+@layer modules {
+  .rpgup-block {
+    margin: 0.75rem 0;
+    padding: 0.7rem 0.9rem;
+    border-radius: 6px;
+    border-left: 4px solid currentColor;
+  }
+
+  .rpgup-block-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-bottom: 0.35rem;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .rpgup-narrative {
+    border-left-color: #6b4e2e;
+    background: color-mix(in srgb, #c8a97e 14%, transparent);
+    font-style: italic;
+  }
+
+  .rpgup-gm-secret {
+    border-left-color: #7a2c2c;
+    background: color-mix(in srgb, #9e3b3b 12%, transparent);
+  }
+
+  .rpgup-check {
+    border-left-color: #2f5e7a;
+    background: color-mix(in srgb, #3a7ca5 12%, transparent);
+  }
+
+  .rpgup-dialogue {
+    margin: 0.75rem 0;
+    padding: 0.65rem 0.95rem;
+    border-left: 4px solid #4a5d4e;
+    background: color-mix(in srgb, #6b8e72 10%, transparent);
+  }
+
+  .rpgup-dialogue-speaker {
+    display: block;
+    margin-bottom: 0.25rem;
+    font-weight: 700;
+    font-style: normal;
+  }
+
+  .rpgup-encounter {
+    border-left-color: #8c4f1e;
+    background: color-mix(in srgb, #c27834 12%, transparent);
+  }
+
+  .rpgup-callout {
+    border-left-color: #5b5470;
+    background: color-mix(in srgb, #7d739e 10%, transparent);
+  }
+
+  .rpgup-page-ref {
+    display: inline-block;
+    padding: 0.05rem 0.35rem;
+    border-radius: 4px;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    opacity: 0.75;
+    border: 1px solid color-mix(in srgb, currentColor 35%, transparent);
+    vertical-align: baseline;
+  }
+
+  .rpgup-hide-page-refs .rpgup-page-ref {
+    display: none;
+  }
+
+  .rpgup-preview-ok {
+    color: #2d7a47;
+    font-weight: 600;
+  }
+
+  .rpgup-importer-body .form-group[hidden] {
+    display: none;
+  }
+}

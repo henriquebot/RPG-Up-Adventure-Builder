@@ -1,0 +1,59 @@
+{
+  "RPGUP": {
+    "ModuleTitle": "RPG-Up Adventure Builder",
+    "Buttons": {
+      "OpenImporter": "Importar Aventura",
+      "SelectFile": "Selecionar JSON",
+      "Import": "Importar Diários",
+      "Cancel": "Cancelar"
+    },
+    "Settings": {
+      "ShowPageRefs": {
+        "Name": "Exibir referências de página original",
+        "Hint": "Mostra discretamente os marcadores de página do PDF/impresso dentro dos JournalEntries importados."
+      },
+      "DefaultPackPrefix": {
+        "Name": "Prefixo padrão para compêndios",
+        "Hint": "Usado ao sugerir o identificador de novos compêndios de aventura criados pelo importador."
+      }
+    },
+    "Importer": {
+      "Title": "RPG-Up — Importador de Diários de Aventura",
+      "Description": "Importe um pacote JSON gerado pelo pipeline (tools/build-journals.mjs) para um compêndio de JournalEntry ou diretamente no mundo atual, preservando hierarquia, formatação semântica, links @UUID e referências de página.",
+      "FileLabel": "Arquivo de payload (.json)",
+      "NoFileSelected": "Nenhum arquivo selecionado.",
+      "TargetLabel": "Destino da importação",
+      "TargetCompendiumNew": "Criar novo compêndio no mundo",
+      "TargetCompendiumExisting": "Usar compêndio existente",
+      "TargetWorld": "Importar diretamente nos Diários do mundo",
+      "NewPackLabel": "Rótulo do novo compêndio",
+      "NewPackName": "Identificador do novo compêndio (slug)",
+      "ExistingPackLabel": "Compêndio de JournalEntry",
+      "NoPacksAvailable": "Nenhum compêndio de JournalEntry disponível neste mundo.",
+      "ConflictLabel": "Quando um diário com o mesmo ID já existir",
+      "ConflictSkip": "Manter existente (ignorar duplicado)",
+      "ConflictReplace": "Atualizar diários existentes (sobrescreve edições)",
+      "PreviewSummary": "Aventura: {adventureId} | Pastas: {folders} | Diários: {entries} | Páginas: {pages}",
+      "Warnings": {
+        "GmOnly": "Apenas o Mestre pode importar aventuras e compêndios.",
+        "MissingFile": "Selecione um arquivo JSON válido antes de importar.",
+        "MissingPackName": "Informe um rótulo e identificador válidos para o novo compêndio.",
+        "MissingTargetPack": "Selecione um compêndio de JournalEntry de destino."
+      },
+      "Notifications": {
+        "Success": "Importação concluída: {folders} pasta(s) e {entries} diário(s) processado(s) ({skipped} ignorado(s)).",
+        "UnresolvedLinks": "Aviso: {count} referência(s) interna(s) [[ref:...]] não foram resolvidas.",
+        "Error": "Falha ao importar pacote de aventura: {message}"
+      }
+    },
+    "Blocks": {
+      "Narrative": "Narração",
+      "GmSecret": "Segredo do Mestre",
+      "Check": "Teste",
+      "Dialogue": "Diálogo",
+      "Encounter": "Encontro",
+      "Callout": "Nota",
+      "PageRef": "Pág."
+    }
+  }
+}

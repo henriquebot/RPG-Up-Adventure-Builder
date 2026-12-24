@@ -1,0 +1,79 @@
+<section class="rpgup-importer-body">
+  <p class="notes">{{localize "RPGUP.Importer.Description"}}</p>
+
+  <div class="form-group">
+    <label>{{localize "RPGUP.Importer.FileLabel"}}</label>
+    <div class="form-fields">
+      <input type="file" name="payloadFile" accept=".json,application/json" />
+    </div>
+    {{#if hasPayload}}
+      <p class="hint rpgup-preview-ok">{{fileName}} — {{preview}}</p>
+    {{else}}
+      <p class="hint">{{localize "RPGUP.Importer.NoFileSelected"}}</p>
+    {{/if}}
+  </div>
+
+  <div class="form-group">
+    <label>{{localize "RPGUP.Importer.TargetLabel"}}</label>
+    <div class="form-fields">
+      <select name="target">
+        <option value="compendium-new">{{localize "RPGUP.Importer.TargetCompendiumNew"}}</option>
+        <option value="compendium-existing">{{localize "RPGUP.Importer.TargetCompendiumExisting"}}</option>
+        <option value="world">{{localize "RPGUP.Importer.TargetWorld"}}</option>
+      </select>
+    </div>
+  </div>
+
+  <div data-target-group="compendium-new">
+    <div class="form-group">
+      <label>{{localize "RPGUP.Importer.NewPackLabel"}}</label>
+      <div class="form-fields">
+        <input type="text" name="packLabel" value="{{suggestedLabel}}" />
+      </div>
+    </div>
+    <div class="form-group">
+      <label>{{localize "RPGUP.Importer.NewPackName"}}</label>
+      <div class="form-fields">
+        <input type="text" name="packName" value="{{suggestedSlug}}" />
+      </div>
+    </div>
+  </div>
+
+  <div data-target-group="compendium-existing" hidden>
+    <div class="form-group">
+      <label>{{localize "RPGUP.Importer.ExistingPackLabel"}}</label>
+      <div class="form-fields">
+        {{#if hasPacks}}
+          <select name="collection">
+            {{#each packs}}
+              <option value="{{this.collection}}">{{this.label}} ({{this.collection}})</option>
+            {{/each}}
+          </select>
+        {{else}}
+          <p class="hint">{{localize "RPGUP.Importer.NoPacksAvailable"}}</p>
+        {{/if}}
+      </div>
+    </div>
+  </div>
+
+  <div class="form-group">
+    <label>{{localize "RPGUP.Importer.ConflictLabel"}}</label>
+    <div class="form-fields">
+      <select name="onConflict">
+        <option value="skip">{{localize "RPGUP.Importer.ConflictSkip"}}</option>
+        <option value="replace">{{localize "RPGUP.Importer.ConflictReplace"}}</option>
+      </select>
+    </div>
+  </div>
+
+  <footer class="form-footer">
+    <button type="button" data-action="cancel">
+      <i class="fa-solid fa-xmark"></i>
+      {{localize "RPGUP.Buttons.Cancel"}}
+    </button>
+    <button type="submit">
+      <i class="fa-solid fa-file-import"></i>
+      {{localize "RPGUP.Buttons.Import"}}
+    </button>
+  </footer>
+</section>
