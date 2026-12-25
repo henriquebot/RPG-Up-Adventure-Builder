@@ -1,0 +1,45 @@
+{
+  "id": "rpg-up-alem-da-fronteira",
+  "title": "Além da Fronteira",
+  "description": "Aventura de D&D 5e (2024) em português brasileiro para Foundry VTT V14. Duo-shot introdutória para cinco personagens de 3º nível, ambientada em Thunderstone e Hultail, com gancho para Monksblade.",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.371",
+    "maximum": "14"
+  },
+  "authors": [
+    {
+      "name": "RPG Up",
+      "url": "https://github.com/henriquebot"
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "manifest": "https://raw.githubusercontent.com/foundryvtt/dnd5e/master/system.json",
+        "compatibility": {
+          "minimum": "6.1.0",
+          "verified": "6.1.2"
+        }
+      }
+    ],
+    "requires": [],
+    "recommends": []
+  },
+  "esmodules": [],
+  "styles": [],
+  "languages": [
+    {
+      "lang": "pt-BR",
+      "name": "Português (Brasil)",
+      "path": "lang/pt-BR.json"
+    }
+  ],
+  "packs": [],
+  "url": "https://github.com/henriquebot/RPG-Up-Alem-da-Fronteira",
+  "manifest": "https://raw.githubusercontent.com/henriquebot/RPG-Up-Alem-da-Fronteira/main/module.json",
+  "download": "https://github.com/henriquebot/RPG-Up-Alem-da-Fronteira/archive/refs/heads/main.zip"
+}
