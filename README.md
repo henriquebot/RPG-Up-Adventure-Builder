@@ -2,7 +2,7 @@
 
 **Módulo de aventura para Foundry Virtual Tabletop V14**, em português brasileiro.
 
-**Além da Fronteira** é uma aventura independente de Dungeons & Dragons 5e (2024), planejada para cinco personagens de 3º nível e aproximadamente duas sessões de 90–105 minutos. Foi desenvolvida inicialmente no contexto do Grupo 1 (G1), mas **não é exclusiva desse grupo nem depende de acontecimentos, personagens ou decisões de outra campanha**. Pode ser instalada e narrada por qualquer mestre, para qualquer grupo que atenda à proposta da aventura.
+**Além da Fronteira** é uma aventura independente de Dungeons & Dragons 5e (2024), planejada para cinco personagens de 3º nível e aproximadamente duas sessões de 90–105 minutos. Pode ser instalada e narrada por qualquer mestre, para qualquer grupo que atenda à proposta da aventura.
 
 A aventura começa em **Thunderstone**, acompanha os personagens pela estrada até **Hultail** e termina com a descoberta de uma pista que aponta para **Monksblade**. Seu arco introdutório possui começo, desenvolvimento e encerramento próprios; o gancho final permite uma continuação opcional, sem exigir conhecimento prévio de outra campanha.
 
