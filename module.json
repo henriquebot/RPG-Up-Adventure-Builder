@@ -1,7 +1,7 @@
 {
   "id": "rpg-up-alem-da-fronteira",
   "title": "Além da Fronteira",
-  "description": "Aventura de D&D 5e (2024) em português brasileiro para Foundry VTT V14. Duo-shot introdutória para cinco personagens de 3º nível, ambientada em Thunderstone e Hultail, com gancho para Monksblade.",
+  "description": "Aventura independente de D&D 5e (2024) para Foundry VTT V14, em português brasileiro. Preparada para cinco personagens de 3º nível e cerca de duas sessões. Não depende de grupo ou campanha anterior.",
   "version": "0.1.0",
   "compatibility": {
     "minimum": "14",
