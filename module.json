@@ -1,8 +1,8 @@
 {
   "id": "rpg-up-alem-da-fronteira",
   "title": "Além da Fronteira",
-  "description": "Aventura independente de D&D 5e (2024) para Foundry VTT V14, em português brasileiro. Preparada para cinco personagens de 3º nível e cerca de duas sessões. Não depende de grupo ou campanha anterior.",
-  "version": "0.1.0",
+  "description": "Aventura independente em Cormyr para cinco personagens de 3º nível. Cinco capítulos para o mestre e quatro documentos para compartilhar em duas sessões de D&D 2024. Mapas e fichas à parte.",
+  "version": "0.2.0",
   "compatibility": {
     "minimum": "14",
     "verified": "14.371",
@@ -19,7 +19,6 @@
       {
         "id": "dnd5e",
         "type": "system",
-        "manifest": "https://raw.githubusercontent.com/foundryvtt/dnd5e/master/system.json",
         "compatibility": {
           "minimum": "6.1.0",
           "verified": "6.1.2"
@@ -38,7 +37,30 @@
       "path": "lang/pt-BR.json"
     }
   ],
-  "packs": [],
+  "packs": [
+    {
+      "name": "capitulos",
+      "label": "Além da Fronteira — Capítulos",
+      "path": "packs/capitulos",
+      "type": "JournalEntry",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "pistas",
+      "label": "Além da Fronteira — Pistas",
+      "path": "packs/pistas",
+      "type": "JournalEntry",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
   "url": "https://github.com/henriquebot/RPG-Up-Alem-da-Fronteira",
   "manifest": "https://raw.githubusercontent.com/henriquebot/RPG-Up-Alem-da-Fronteira/main/module.json",
   "download": "https://github.com/henriquebot/RPG-Up-Alem-da-Fronteira/archive/refs/heads/main.zip"

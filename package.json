@@ -1,0 +1,11 @@
+{
+  "name": "rpg-up-alem-da-fronteira",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node compilar.mjs",
+    "test": "node compilar.mjs --check"
+  },
+  "engines": {"node": ">=22"},
+  "devDependencies": {"@foundryvtt/foundryvtt-cli": "3.0.5", "marked": "16.4.2"}
+}
